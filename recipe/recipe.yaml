@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: glaze
-  version: 9.1.0
+  version: "10.0.0"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/stephenberry/${{ name }}/archive/v${{ version }}.tar.gz
-  sha256: 55f8a675397c505f9bee6c160e1c26b0085868f185d04d7a7727531fdbff4bd4
+  sha256: f97b9cded54ac8f3b25b77e8c338b16bb731332345a8ca8c456755df1286e77f
 
 build:
   number: 0
